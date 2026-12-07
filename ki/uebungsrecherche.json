@@ -1,0 +1,28 @@
+{
+  "format": "jobkompass-recherche",
+  "version": 1,
+  "unternehmen": [
+    {
+      "name": "Radservice Morgenrot eG",
+      "ort": "Musterhafen",
+      "profil": "Fiktiver Übungsbetrieb. Der mitgebrachte Beispieltext beschreibt eine Fahrradwerkstatt mit Ersatzteillager."
+    }
+  ],
+  "chancen": [
+    {
+      "firma": "Radservice Morgenrot eG",
+      "titel": "Mitarbeit im Ersatzteillager",
+      "art": "Stelle",
+      "ort": "Musterhafen",
+      "bereich": "Lager und Warenannahme",
+      "pruefdatum": "2026-01-15",
+      "briefing": "Fiktive Anzeige aus der Arbeitskarte uebungsfall.txt, im Szenario am 15.01.2026 gelesen. Lieferungen mit Lieferscheinen vergleichen, Fehlmengen melden und Teile ins Regal legen. 25 Stunden pro Woche, Arbeitsbeginn zwischen 8 und 10 Uhr. Kein Webabruf, keine echte Vakanz.",
+      "huerden": "Die Anzeige wünscht Erfahrung mit Warenwirtschaftssoftware. Umfang der Einarbeitung und Vergütung sind offen."
+    }
+  ],
+  "lauf": {
+    "titel": "Übung mit einer mitgebrachten Anzeige",
+    "datum": "2026-01-15",
+    "notiz": "Fiktiver Einzellauf aus uebungsfall.txt. Ein bereitgestellter Text ausgewertet, weitere Quellen und aktuelle Verfügbarkeit ungeprüft."
+  }
+}

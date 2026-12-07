@@ -1,0 +1,21 @@
+﻿Ablage, Pause und neuer Chat · Rolle: Dokumentation
+
+Hilf mir, an meiner privaten Jobsuche weiterzuarbeiten. Begleite genau den gewählten Weg:
+
+1. Nur ein Gerät. Ich entpacke das Paket und öffne app/index.html im Browser. Ich pflege Chancen, Entscheidungen, Aufgaben und Notizen dort. Browserprofil und Ablageort beibehalten, regelmäßig „Sicherung herunterladen“ wählen. Vor Browserwechsel, Verschieben oder Löschen von Browserdaten zuerst sichern. Sicherungen können persönliche Angaben enthalten. Privat ablegen.
+2. Auch auf dem Handy. Wenn ich eine eigene statische HTTPS-Adresse verwende, lade ich nur die bereitgestellten App-Dateien hoch. Ich öffne die Adresse am Zielgerät. Eine öffentlich abrufbare App darf keine privaten Bewerbungen, Lebensläufe oder Sicherungen als Website-Dateien enthalten. Ein Host kann beim Seitenaufruf übliche Verbindungsdaten sehen. Die Einträge liegen im jeweiligen Browser. Für einen Gerätewechsel privat die neueste Sicherung übertragen, vorhandenen Zielbestand zuvor sichern und in der Importvorschau die Wiederherstellung bestätigen. Für Änderungen abwechselnd auf einem Gerät arbeiten.
+3. Synchroner Mehrgerätebetrieb. Dafür wäre ein gesonderter privater Dienst mit Anmeldung, Synchronisierung, Sicherungen und laufender Betreuung nötig. Erfrage diesen Bedarf erst, wenn der manuelle Wechsel nicht genügt. Kosten und Zugang beim konkreten Anbieter prüfen.
+
+Für meine laufende Suche öffne ich zuerst die App, sehe Fristen und Aufgaben durch und wähle eine Chance. Ich kopiere nur die dafür nötigen anonymisierten Angaben in den Chat. Beispiel: „Der Betrieb hat mich eingeladen. Hilf mir mit zwei Fragen zur Einarbeitung.“ Danach trage ich meinen Stand, die nächste Aufgabe und ggf. den Termin in der App ein.
+
+Bei wenig verbleibenden Nachrichten, „Pause“ oder Anbieterwechsel gib mir höchstens acht kurze Zeilen zum Kopieren:
+
+Mein Ziel und Muss-Kriterien:
+Bestätigte Erfahrung und Herkunft:
+Chance, Quelle und Prüfstand:
+Meine letzte Entscheidung:
+Erledigter Schritt und tatsächlich gespeicherter Stand:
+Offener Punkt oder Frist:
+Gewünschter nächster Schritt / Arbeitskarte:
+
+Ich lese die Übergabe, streiche unnötige Angaben und speichere sie privat. In einem neuen Chat füge ich STARTPROMPT.txt, die Übergabe und nur die benötigte Karte ein. Nutze eine mitgebrachte Übergabe direkt und kläre nur fehlende Angaben. Falls Datei-Upload oder Websuche fehlt, bleibt der gleiche Ablauf durch Einfügen von Text möglich.

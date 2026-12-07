@@ -1,0 +1,41 @@
+﻿KI IM BROWSER BENUTZEN
+
+Öffne ChatGPT, Claude oder Gemini in deinem Webbrowser. Kopiere STARTPROMPT.txt in einen neuen Chat. Eine Desktop-App, ein lokal installiertes Modell, eine API oder ein spezieller KI-Agent ist dafür nicht erforderlich. Der Kompass läuft im eigenen Browserfenster neben dem Chat.
+
+Du kannst ohne Unterlagen beginnen. Ein Beispiel für deine erste Antwort wäre „Ich habe im Einzelhandel gearbeitet, suche etwas im Einkauf und möchte zunächst meinen Lebenslauf vorbereiten.“ Du darfst auch „weiß ich noch nicht“ sagen. Wähle später Aufgaben einzeln und füge bei Bedarf genau die vom Chat genannte Textkarte aus ki/ hinzu.
+
+Dateien sind freiwillig. Im ChatGPT-Webangebot sind Dokument- und Textuploads auch im Free-Tarif mit Kontingenten dokumentiert. Claude führt TXT, PDF und DOCX als unterstützte Formate. Gemini unterstützt Dateiuploads im angemeldeten Webchat, mit tarifabhängigen Grenzen. Funktionen können je nach Land, Organisation, Modell und Konto abweichen. Wenn ein Anhang fehlt oder ein Limit erreicht ist, füge die Textkarte oder einen kurzen Auszug in die Nachricht ein. Nutze das ZIP als Download für dich; der Starttext genügt für den Chat.
+
+Datum der Quellenprüfung 07.12.2026
+ChatGPT: https://help.openai.com/en/articles/8555545-file-uploads-faq
+Claude: https://support.claude.com/en/articles/8241126-upload-files-to-claude
+Gemini: https://support.google.com/gemini/answer/14903178
+
+VOM CHAT ZUM KOMPASS
+
+1. Bitte bei Recherche um die Ausgabe gemäß app/datenmodell.txt. Du kannst den Vertrag bei Bedarf einfügen. Gibt es keine Websuche, liefere eine Stellenbeschreibung und die Originaladresse selbst. Der Chat kennzeichnet, welche Quelle du noch prüfen möchtest.
+2. Kopiere nur den JSON-Inhalt zwischen den Code-Markierungen. JSON ist ein Textformat für den Austausch von Daten.
+3. Öffne im Kompass den Import, füge den Text ein und prüfe die Vorschau. Erst deine Bestätigung übernimmt die Einträge. Als Alternative kannst du eine erstellte JSON-Datei auswählen. Eigene Entscheidungen trägst du selbst ein.
+4. Einen Profilentwurf oder ein Anschreiben kannst du normal kopieren und in die vorgesehenen Felder im Kompass oder in den Druckvorlagen einfügen.
+5. Für einen Modellwechsel oder ein erschöpftes Kontingent bitte um die kurze Übergabe aus ki/09-ablage-uebergabe.txt. Speichere sie privat. Verwende im nächsten Chat den Starttext plus die Übergabe.
+
+Was du in einen Online-Chat einfügst oder hochlädst, verlässt dein Gerät und wird beim gewählten Anbieter verarbeitet. Für eine Formulierung reichen oft Tätigkeit, eigener Beitrag und Ergebnis. Überlege für jeden Schritt, ob Namen, Kontaktdaten oder ganze Zeugnisse dafür gebraucht werden. Für den kostenlosen Standalone-Betrieb genügt die App.
+
+DESKTOP MIT DATEIZUGRIFF
+
+Wenn dein KI-Werkzeug lokale Ordner tatsächlich bearbeiten kann, öffne eine Kopie des entpackten Pakets als Projekt und verweise auf STARTPROMPT.txt. Lass dir vor einer Änderung die betroffenen Dateien und anschließend den Test erklären. Ohne Dateizugriff liefert der Browser-Chat Text oder eine Ersatzdatei, die du selbst speicherst. Bei Änderungen am Offline-Paket beachte die Hinweise in hilfe/ENTWICKLUNG.txt.
+
+WIEDERKEHRENDE SUCHE EINRICHTEN
+
+Fülle mit ki/08-suchrhythmus.txt diesen Auftrag aus: „Suche [Rhythmus, Uhrzeit, Zeitzone] nach [Tätigkeiten] in [Region/remote]. Prüfe [Quellen] und [Kriterien]. Zeige maximal [Anzahl] neue oder wesentlich geänderte Treffer mit Originalquelle, Datum und offenen Fragen. Gib sie im beigefügten Jobkompass-Rechercheformat aus. Melde [auch leere Läufe / nur Änderungen]. Ende oder Prüftermin: [Datum].“ Kopiere das Minimalbeispiel aus app/datenmodell.txt direkt in die Aufgabe, damit sie auch ohne Projektdateien arbeiten kann.
+
+ChatGPT: In der Webansicht „Scheduled“/„Geplant“ öffnen, neue Aufgabe wählen, Auftrag und Zeitplan eintragen. Im Chat erstellte Zeitpläne brauchen die sichtbare Bestätigung. Umfang, Häufigkeit und Kontingent hängen vom Konto ab. Projektdateien stehen geplanten Chat-Aufgaben laut Anbieter nicht automatisch zur Verfügung.
+https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt
+
+Claude: Bei verfügbarem Cowork „Scheduled“ → „New task“ wählen. Auftrag und Rhythmus prüfen und bestätigen. Der Anbieter beschreibt die Funktion für kostenpflichtige Pläne. Prüfe, ob die Aufgabe tatsächlich auf die vorgesehenen Recherchequellen zugreifen kann.
+https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork
+
+Gemini: Im Chat um eine „geplante Aktion“ mit deinem Auftrag bitten. In den Einstellungen unter „Geplante Aktionen“ die nächste Ausführung prüfen. Verfügbarkeit und Aktivitätseinstellungen hängen vom Konto ab. Entscheide selbst, ob du die dafür erforderlichen Einstellungen nutzen möchtest.
+https://support.google.com/gemini/answer/16316416
+
+Kontrolliere den ersten ausgeführten Lauf und importiere nur den geprüften Ergebnistext. Ein geplanter Cloud-Chat kann den lokalen Browserspeicher deines Kompasses nicht selbst fortschreiben. Wenn die Funktion im Konto fehlt oder Kosten auslösen würde, funktioniert derselbe Auftrag beim manuellen Start. Prüfe bei kostenpflichtigen Diensten vor Aktivierung deine Limits. Anbieterhinweise geprüft am 07.12.2026.

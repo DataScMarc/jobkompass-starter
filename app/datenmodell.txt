@@ -1,0 +1,111 @@
+﻿Jobkompass · Recherche als JSON
+Version 1
+
+Eine Recherche bringt Stellen, Ideen für Initiativbewerbungen und Unternehmen in
+deinen Jobkompass. Du kannst die JSON-Datei unter „Recherche“ öffnen oder ihren
+Inhalt dort einfügen. Prüfe die Vorschau und bestätige erst dann die Übernahme.
+
+Ein minimales Beispiel
+
+{
+  "format": "jobkompass-recherche",
+  "version": 1,
+  "chancen": [
+    {
+      "firma": "Fiktiver Übungsbetrieb",
+      "titel": "Ausbildungsplatz im Lager",
+      "art": "Stelle"
+    }
+  ]
+}
+
+Die Datei ../ki/uebungsrecherche.json enthält ein durchgängiges Übungsbeispiel.
+
+Welche Angaben passen wohin?
+
+„format“ und „version“ wie im Beispiel übernehmen. Mindestens eine Chance
+oder ein Unternehmen eintragen. Du darfst beide Listen in einer Datei verwenden.
+Die Feldnamen unten müssen genau so geschrieben werden. Werte sind Text,
+mit Ausnahme der Versionsnummer. Unbekannte Angaben weglassen.
+
+chancen       Liste von Chancen
+  firma       Pflicht. Name des Arbeitgebers.
+  titel       Pflicht. Stellenbezeichnung oder Ziel einer Initiativbewerbung.
+  art         Pflicht. „Stelle“ oder „Initiative“.
+  ort         Arbeitsort, soweit bekannt.
+  bereich     Berufsfeld oder Tätigkeitsbereich.
+  quelle      Vollständige öffentliche HTTP(S)-Adresse, idealerweise Direktlink.
+  pruefdatum  Tag der tatsächlichen Sichtung im Format JJJJ-MM-TT.
+  frist       Belegte Bewerbungsfrist im Format JJJJ-MM-TT. Deine persönliche
+              Wiedervorlage pflegst du unabhängig davon in der App.
+  briefing    Aufgaben, Belege und begründete Einschätzung in eigenen Worten.
+              Bei einem mitgebrachten Text hier auch die Herkunft nennen.
+  huerden     Anforderungen, offene Fragen und ungeprüfte Angaben.
+
+unternehmen   Liste von Unternehmen. Ein Unternehmen darf ohne Chance stehen.
+  name        Pflicht. Name des Arbeitgebers.
+  ort         Standort, auf den sich die Recherche bezieht.
+  website     Vollständige HTTP(S)-Adresse der offiziellen Website.
+  karriere    Vollständige HTTP(S)-Adresse der Karriere- oder Stellenseite.
+  profil      Tätigkeit am Standort, Belege und offene Fragen.
+  pruefdatum  Tag der Sichtung im Format JJJJ-MM-TT.
+
+lauf          Optionales einzelnes Objekt zum Suchlauf.
+  titel       Pflicht, wenn „lauf“ vorhanden ist. Kurzer Name des Suchlaufs.
+  datum       Pflicht, wenn „lauf“ vorhanden ist. Suchdatum im Format JJJJ-MM-TT.
+  notiz       Durchsuchte Quellen, Abdeckung, offene Punkte oder nächster Schritt.
+
+Was geschieht beim erneuten Import?
+
+Chancen werden anhand von Firma, Titel, Art, Ort und Quellenadresse zugeordnet.
+Bei Unternehmen zählen Name und Ort. Für Suchläufe zählen Titel und Datum.
+Großschreibung und zusätzliche Leerzeichen in Namen, Titeln und Orten sind für
+die Zuordnung unerheblich. Bei Adressen unterscheidet die App den URL-Pfad
+einschließlich der Großschreibung. Verwende möglichst denselben direkten Link.
+Verschiedene Stellenlinks können verschiedene Ausschreibungen bezeichnen.
+Geänderte Zuordnungsmerkmale können daher einen neuen Eintrag ergeben.
+
+Bei einer eindeutigen Zuordnung ergänzt oder aktualisiert die App vorhandene
+Recherchefelder. Leere und ausgelassene optionale Werte erhalten vorhandene
+Angaben. Eigene Notizen, Entscheidungen, Favoriten, Wiedervorlagen und
+Bewerbungsstände lassen sich ausschließlich in der App bearbeiten. Ein bereits
+vorhandener Suchlauf behält seine persönliche Ergebnisnotiz.
+
+Zurückgestellte und abgelehnte Chancen behalten ihre Entscheidung, auch wenn
+ein späterer Suchlauf das Briefing aktualisiert. Durch Löschen entfernst du
+den gesamten Eintrag. Taucht dieselbe Stelle nach dem Löschen wieder in einem
+Import auf, wird sie als neue offene Chance angelegt. Möchtest du deine
+Entscheidung für spätere Suchläufe behalten, wähle „Abgelehnt“.
+
+Die Vorschau zählt neue, geänderte und unveränderte Einträge. Doppelte
+Eingaben, mehrdeutige Zuordnungen, unbekannte Felder und ungeeignete Werte
+führen zu einem Fehler für die ganze Datei. Ändert sich der Datenbestand nach
+der Vorschau in einem anderen Tab, prüfe die Vorschau erneut.
+
+Größen und Formate
+
+Je Recherchedatei höchstens 1.000 Chancen und Unternehmen zusammen, zusätzlich
+ein Suchlauf. Der Gesamtbestand fasst bis zu 5.000 Einträge. Für jede Datei
+und den gespeicherten Gesamtbestand gilt eine Obergrenze von 8 MiB in UTF-8.
+Kurze Textfelder erlauben bis zu 500 Zeichen, Adressen bis zu 2.048 und lange
+Texte bis zu 20.000. Eine Adresse beginnt mit http:// oder https:// und
+enthält keine eingebetteten Zugangsdaten. Ein Datum muss im Kalender existieren.
+
+Sicherungen und Gerätewechsel
+
+„Sicherung herunterladen“ exportiert den vollständigen Bestand mit allen
+acht Datenbereichen und den persönlichen Angaben im Klartext. Bewahre die
+Datei privat auf. Das Format „jobkompass-sicherung“ trägt die Versionsnummer 1.
+Behandle die exportierte Datei als Einheit. Die Wiederherstellung ersetzt nach
+Bestätigung sämtliche Einträge dieses App-Speichers, auch Entscheidungen und
+Notizen. Sichere den aktuellen Stand zuvor. Übertrage bei einem Gerätewechsel
+die Datei bewusst und stelle sie am Zielgerät wieder her.
+
+Wenn du eine bereits bestätigte Interviewantwort oder die zugehörige Frage
+änderst, erlischt die Bestätigung beim Speichern. Öffne den Eintrag erneut,
+prüfe die neue Fassung und setze das Häkchen, sobald die Angabe stimmt.
+
+Der Browser verwaltet den Speicher dieser Installation. Bei gesperrtem oder
+vollem Speicher erscheint ein Hinweis. Lade dann die Sicherung herunter, bevor
+du den Tab schließt. Ein neuer Entpackordner, ein anderer Browser oder ein
+anderes Browserprofil kann einen eigenen leeren Bestand anzeigen.

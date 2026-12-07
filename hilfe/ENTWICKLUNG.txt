@@ -1,0 +1,24 @@
+﻿EIGENE KOPIE ANPASSEN
+
+Für die Nutzung reicht der entpackte Ordner. Alle Texte, Designs und Programmquellen stehen unter MIT (LICENSE). Die mitgelieferten Schriftennamen verwenden Systemschriften des Geräts. Eigene Daten sind weder für eine Änderung noch für einen Fehlerbericht erforderlich.
+
+START.html ist der Einstieg. ki/ enthält die Arbeitskarten. app/index.html, app/app.js und die Stylesheets bilden die Oberfläche. app/daten.js enthält Felder, Speicher-, Prüf- und Importregeln. Das Austauschformat ist in app/datenmodell.txt beschrieben. In vorlagen/ befinden sich der separate Druckeditor und dessen Stile.
+
+Für eine neue Funktion: Leere Kopie anlegen, gewünschten Bedienablauf beschreiben und nur die betroffenen Dateien an die eigene KI übergeben. Erhalten bleiben sollten die bisherigen Sicherungen, der Dateistart ohne Server und alle Nutzerentscheidungen bei einem erneuten Rechercheimport. Ändert sich das Sicherungsformat, einen Leseweg für die alte Version vorsehen. Keine persönliche Sicherung als öffentliche Testdatei verwenden.
+
+Für einen Test mit lokalem Webserver (optional, Python 3 erforderlich) im frischen app-Ordner ein Terminal öffnen und eingeben:
+  python -m http.server 8765 --bind 127.0.0.1
+Danach http://127.0.0.1:8765/ im Browser öffnen. Beenden mit Strg+C. Das ist eine PC-Vorschau. Die Adresse auf dem Handy verweist auf das Handy selbst.
+
+Für den mitgelieferten Datenmodell-Test im entpackten Hauptordner mit einer aktuellen Node.js-Version ausführen:
+  node --test tests/daten.test.cjs
+Die Tests brauchen kein Konto, keine Pakete aus dem Internet und keine persönlichen Daten.
+
+Für eine neue Webversion auch die Versionskennung in app/sw.js erhöhen. Neue oder umbenannte statische App-Dateien in dessen Liste aufnehmen. JavaScript und Stylesheets unter richtigen MIME-Typen und das Manifest als application/manifest+json oder application/json ausliefern. Den gesamten app-Ordner unter derselben HTTPS-Adresse aktualisieren. Alle offenen App-Fenster schließen, dann erneut online öffnen. Anschließend den Start ohne Netzwerk prüfen.
+
+Kurzer Abnahmetest für eigene Änderungen:
+– Frisch entpackt: App per Doppelklick öffnen, Chance anlegen, entscheiden, schließen und wieder öffnen.
+– Übungsrecherche importieren, eigene Notiz ändern, Recherche erneut einfügen. Entscheidung und eigene Notiz müssen erhalten bleiben.
+– Sicherung herunterladen, in eine zweite leere Umgebung importieren und Einträge vergleichen.
+– Handy-Ansicht und Offline-Neustart nach erster Online-Einrichtung prüfen.
+– Drucken als PDF und Entwurf sichern/laden mit denselben Texten ausprobieren.

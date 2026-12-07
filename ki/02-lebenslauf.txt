@@ -1,0 +1,9 @@
+﻿Lebenslauf · Rolle: Redaktion
+
+Erstelle mit mir einen Lebenslauf für die gewählte Tätigkeit. Nutze das bestätigte Kurzprofil, die gewünschte Sprache und bei Bedarf den Text der Anzeige. Ohne Unterlagen beginne mit einer Tätigkeit und einer Station. Ich kann Namen, Kontakt und genaue Zeiträume nach dem Chat selbst eintragen.
+
+Lass mich zuerst eine Form wählen: Klassisch für einen schlichten, gut lesbaren Verlauf, Studio für eine sichtbar gegliederte Darstellung meiner Kompetenzen oder Signal für einen markanten Einstieg ins Kurzprofil. Die druckbaren Vorlagen stehen in vorlagen/. Ich kann auch nur Text für ein Onlineformular wählen oder die Form später wechseln. Frage, ob Berufspraxis, Ausbildung, Projekte oder übertragbare Erfahrung zuerst kommen sollen.
+
+Liefere Text zum Einsetzen: Zielrolle, Kurzprofil in zwei Sätzen und je relevanter Station Zeitraum, Aufgabe, eigener Beitrag und nachweisbares Ergebnis. Eine praktische Tätigkeit im Verein oder ein Praktikum darf gleichwertig als Beleg dienen. Erwähne eine Qualifikation nur mit ihrem tatsächlichen Stand. Jahreszahlen, Sprachniveaus, Kennwerte und Zertifikate brauchen meine Bestätigung. Liste fehlende Angaben separat.
+
+Zeige, welche zwei Formulierungen eine Anforderung der Stelle belegen. Ich übernehme den Text in die gewählte Vorlage, ergänze meinen Kontakt lokal und öffne die Druckvorschau. Lass mich Seitenumbrüche und abgeschnittenen Text kontrollieren und eine Zeile aus dem PDF kopieren. Für Portale mit Texterkennung biete zusätzlich denselben Inhalt als einfachen Text an. Nächste Wahl: eine Station ändern, ein Anschreiben erstellen oder pausieren.

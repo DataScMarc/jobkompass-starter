@@ -1,0 +1,32 @@
+﻿WELCHER BETRIEB PASST ZU MIR?
+
+Am Computer allein: ZIP entpacken, START.html im Browser öffnen. Die App funktioniert offline, ohne KI und ohne Konto. Verwende denselben Browser und Ordner. Ein Privatfenster, das Löschen von Browserdaten oder ein verschobener Ordner kann den Stand unzugänglich machen. Lade regelmäßig eine Sicherung herunter und prüfe den Download.
+
+Am Handy als App: Stelle die leeren Programmdateien unter einer eigenen HTTPS-Adresse bereit. Wer sie aufruft, erhält eine eigene leere Oberfläche. Eingaben speichert der jeweilige Browser auf dem Gerät. Wer die Hosting-Adresse und deren Programmdateien kontrolliert, kann den ausgelieferten Code ändern. Wähle deshalb ein Konto und eine eigene Subdomain, denen du vertraust. Verwende für private Einträge kein gemeinsam genutztes Browserprofil.
+
+EINFACHER KOSTENLOSER WEG ÜBER CLOUDFLARE PAGES
+
+1. Entpacke eine frische Kopie und öffne den Ordner app. Du erkennst ihn an index.html, manifest.webmanifest, den JavaScript-Dateien und icons/. Lade nur diesen Ordner mit den Programmdateien hoch. Bewahre Sicherungen, Bewerbungsentwürfe, Zeugnisse und Lebensläufe außerhalb dieses Ordners auf.
+2. Melde dich mit deinem eigenen Cloudflare-Konto an. Unter „Workers & Pages“ eine Anwendung erstellen, „Pages“ und die Option für direkten Upload/Drag-and-drop wählen. Einen freien Projektnamen wählen, den Ordner mit index.html auf oberster Ebene hochladen und bereitstellen. Für diese App reicht der kostenlose Tarif für statische Dateien. Kontingente und Menünamen können sich ändern. Eine eigene gekaufte Domain brauchst du nicht.
+3. Öffne die angezeigte HTTPS-Adresse (endet gewöhnlich auf pages.dev). Wenn du eine 404-Seite siehst, prüfe, ob index.html auf der obersten Ebene der Bereitstellung liegt. Für ein Update dieselbe Projektadresse nutzen und vorher privat sichern.
+4. Auf dem iPhone die Adresse in Safari öffnen. Im Menü „Teilen“ wählen, „Zu Home-Bildschirm hinzufügen“, falls angezeigt „Als Web-App öffnen“ aktivieren, dann hinzufügen. Auf Android in Chrome das Menü öffnen und „App installieren“ oder „Zum Startbildschirm hinzufügen“ wählen. Öffne die installierte App einmal online. Warte auf die Meldung zur Offline-Bereitschaft. Schalte testweise den Flugmodus ein und öffne sie erneut.
+
+ALTERNATIVEN
+
+GitHub Pages ist für öffentliche Repositorys im Free-Tarif verfügbar. Mit deinem eigenen GitHub-Konto ein leeres öffentliches Repository für diese Programmdateien erstellen, den Inhalt von app/ oben im Repository ablegen und unter Settings → Pages „Deploy from a branch“ sowie den Branch und „/(root)“ wählen. Die HTTPS-Adresse erscheint nach dem ersten Build. Achte auf eine eigene vertrauenswürdige Origin: Projekte unter derselben Kombination von Protokoll und Hostnamen teilen sich Browser-Sicherheitsgrenzen. Eine eigene Subdomain trennt Anwendungen voneinander.
+
+Bei vorhandenem STRATO- oder anderem Webspace mit HTTPS den Inhalt von app/ in ein eigenes Webverzeichnis, vorzugsweise auf einer eigenen Subdomain, hochladen und dessen Adresse öffnen. Für diesen Modus genügt statisches Hosting ohne Datenbank. Die Kosten richten sich nach deinem bestehenden Tarif.
+
+ZWISCHEN GERÄTEN WECHSELN
+
+Lade im Kompass eine Sicherung herunter. Übertrage sie über einen privaten Weg auf das zweite Gerät, öffne dort dieselbe App und wähle beim Import die Sicherungsdatei aus. Lies die Vorschau und bestätige das Ersetzen des dortigen Stands erst nach einer eigenen Sicherung. Safari, eine installierte Web-App und verschiedene Browser können getrennte Speicher besitzen. Wähle nach der Übertragung ein Gerät als aktuellen Arbeitsstand. Parallele Änderungen auf zwei Geräten werden durch die Wiederherstellung nicht zusammengeführt.
+
+Wer einen laufend gemeinsamen Stand auf PC und Handy braucht, benötigt eine private Synchronisierung mit Anmeldung, geschützten Datenzugriffen, Konfliktbehandlung und Sicherungsstrategie. Diese Betriebsart erfordert einen separat eingerichteten Backend-Dienst, Zugriffsdaten und laufende Pflege. Kläre vor der Einrichtung mit deiner KI, wer hostet, wie Daten geschützt und gesichert werden und welche Kosten entstehen dürfen. Die statische Version ermöglicht den beschriebenen privaten Dateitransfer sofort.
+
+Anleitungen und Tarifgrenzen, geprüft am 07.12.2026
+Cloudflare Upload: https://developers.cloudflare.com/pages/get-started/direct-upload/
+Cloudflare Free: https://developers.cloudflare.com/pages/platform/limits/
+GitHub Pages: https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages
+GitHub Einstellungen: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+Apple: https://support.apple.com/de-de/guide/iphone/iphea86e5236/ios
+Android: https://support.google.com/chrome/answer/9658361

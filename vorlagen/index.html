@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <title>Bewerbungsunterlagen · Jobkompass</title>
+  <link rel="stylesheet" href="druck.css"><script defer src="vorlagen.js"></script>
+</head>
+<body>
+<header class="toolbar"><a href="../START.html">Jobkompass</a><h1>Bewerbungsunterlagen</h1>
+  <p>Trage bestätigte Angaben ein oder füge deinen Text aus dem Chat ein. Leere Abschnitte entfallen im Ausdruck.
+  Mit „Entwurf sichern“ speicherst du deine Eingaben als private Datei.</p>
+  <div class="actions">
+    <button id="save">Entwurf sichern</button><label class="file">Entwurf laden<input id="load" type="file" accept=".json,application/json"></label>
+    <button class="primary" id="print">Drucken / PDF speichern</button>
+  </div><p role="status" id="status"></p>
+</header>
+<main><section class="editor" aria-label="Dokument bearbeiten">
+ <label>Dokument<select id="type"><option value="cv">Lebenslauf</option><option value="letter">Anschreiben</option></select></label>
+ <label>Gestaltung<select id="design"><option value="klassisch">Klassisch · klare Lesereihenfolge</option><option value="studio">Studio · grüne Seitenleiste</option><option value="signal">Signal · dunkler Kopf, Korallakante</option></select></label>
+ <label id="order-field">Nach dem Kurzprofil zuerst zeigen<select id="order"><option value="experience">Erfahrung und Praxis</option><option value="education">Ausbildung und Weiterbildung</option><option value="projects">Projekte und Arbeitsproben</option></select></label>
+ <p>Für Bewerbungsportale eignet sich „Klassisch“ mit einer Spalte. Die anderen Varianten setzen unterschiedliche Schwerpunkte. Alle drei lassen sich auch in Schwarz-Weiß lesen.</p>
+ <div id="fields"></div>
+</section>
+<article id="paper" class="paper klassisch" aria-label="Druckvorschau"></article></main>
+</body></html>

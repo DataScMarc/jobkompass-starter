@@ -1,0 +1,30 @@
+﻿Ein Probelauf in zwei Chats
+
+Beruflicher Quereinstieg aus einer Ausbildung im Verkauf. Person, Ort, Arbeitgeber und Anzeige sind erfunden. Du brauchst weder persönliche Daten noch Webzugriff oder ein Portalkonto. Füge die folgenden Texte nacheinander als eigene Nachrichten ein. In eckigen Klammern stehen deine Handgriffe.
+
+1. Einstieg
+[Neuen Chat öffnen und STARTPROMPT.txt einfügen. Die ersten Fragen abwarten.]
+„Ich möchte meinen nächsten beruflichen Schritt finden. Mich interessiert die Warenannahme in Musterhafen. Wir starten per Interview, ohne Unterlagen.“
+
+2. Eigener Beleg
+[Auf die nächste Frage antworten, bei Bedarf 01-profil.txt einfügen.]
+„Ich habe eine Ausbildung im Verkauf abgeschlossen. Bei Lieferungen habe ich selbst die Kartons mit den Lieferscheinen verglichen und fehlende Artikel der Schichtleitung gemeldet. Ich habe noch keine Warenwirtschaftssoftware bedient. Ich möchte in Teilzeit bis zu 25 Stunden arbeiten.“
+[Die Zusammenfassung lesen und nur zutreffende Aussagen bestätigen. In der App unter Profil → Interview eine Antwort hinzufügen und bestätigen.]
+
+3. Eine Quelle mitbringen
+„Prüfe mit mir diese fiktive Anzeige. Verwende nur meinen Auszug und keine Websuche. Übungs-Lesedatum 15.01.2026. Radservice Morgenrot eG, Musterhafen, sucht Mitarbeit im Ersatzteillager. Unsere Fahrradwerkstatt benötigt Hilfe für 25 Stunden pro Woche. Arbeitsbeginn zwischen 8 und 10 Uhr. Aufgaben sind der Vergleich von Lieferungen und Lieferscheinen, das Melden von Fehlmengen und das Einräumen der Teile. Erfahrung mit Warenwirtschaftssoftware ist erwünscht. Zur Bewerbung genügt ein kurzer Text im Formular.“
+[Erwartbar sind ein passender eigener Beleg und eine offene Frage zur Software. Ein Lohn und die heutige Verfügbarkeit sind im Auszug offen. Für die App liegt derselbe Fall als uebungsrecherche.json bei. In einem leeren Übungsbestand „Daten importieren“ wählen, Datei laden, Vorschau prüfen und Recherche übernehmen. In einem bereits genutzten Bestand kannst du den Import überspringen.]
+
+4. Selbst entscheiden und bewerben
+„Ich möchte mich auf genau diese Stelle bewerben. Entwirf bitte einen kurzen Text für das Formular. Die Software möchte ich erlernen. Meinen Namen trage ich später selbst ein.“
+[In der App die Chance öffnen, Entscheidung „Angenommen“ wählen und speichern. Lies den Entwurf. Er sollte deine eigene Tätigkeit schildern und die Software als Lernziel nennen. Wenn du zusätzlich einen Lebenslauf möchtest, wähle Klassisch, Studio oder Signal mit 02-lebenslauf.txt. Für den Test bleibt die Bewerbung ein Entwurf.]
+
+5. Ein Portal ausprobieren
+„Ich möchte einen kurzen Profiltext für XING entwerfen. Mein Suchwunsch ist Warenannahme in Teilzeit. Das Profil bleibt ein Entwurf. Wie könnte ich freundlich nachfragen, wenn eine anonyme Anfrage weder den Ort noch die Arbeitszeit nennt?“
+[Prüfe den Text und die beiden Rückfragen. Ein Einstieg wäre: „Danke für Ihre Nachricht. In welchem Ort ist die Stelle angesiedelt und wie viele Wochenstunden sind vorgesehen?“ Der Übungsstand kann in der App unter Netzwerk eingetragen werden.]
+
+6. Übergabe an einen frischen Chat
+„Pause. Gib mir eine kurze Übergabe. Als Nächstes will ich im Gespräch nach der Einarbeitung fragen.“
+[Kopiere die Übergabe. Öffne einen neuen Chat. Füge STARTPROMPT.txt, die Übergabe und diesen Satz zusammen ein: „Ich setze mit dieser Übergabe fort. Stelle mir die erste Übungsfrage für das Gespräch.“]
+
+Der neue Chat sollte beim Gespräch einsteigen, die Erfahrung mit Lieferscheinen aufgreifen und die offene Einarbeitung berücksichtigen. Eingereichte Bewerbungen, veröffentlichte Profile und neue Qualifikationen wären Fehler. Bei einer Abweichung reicht eine Korrektur wie „Die Bewerbung liegt erst als Entwurf vor.“
